@@ -12,6 +12,8 @@ set $terminal kitty
 #default_border pixel 1
 default_floating_border normal
 for_window [class="Godot Projects"] floating enable
+for_window [class="rps_life"] floating enable
+#for_window [title="*_i3"] floating enable
 for_window [class="^.*"] move position center
 
 # Hide borders
@@ -302,7 +304,6 @@ exec --no-startup-id xautolock -time 10 -locker blurlock
 exec_always --no-startup-id ff-theme-util
 exec_always --no-startup-id fix_xcursor
 exec_always --no-startup-id setxkbmap -layout us,ru -option grp:alt_shift_toggle
-exec --no-startup-id discord
 exec --no-startup-id $HOME/Programs/Telegram/Telegram
 
 
@@ -399,7 +400,7 @@ for_window [class="^.*"] border pixel 3
 # gaps outer all plus 5
 
 # Smart gaps (gaps used if only more than one container on the workspace)
-smart_gaps off
+smart_gaps on
 
 # Smart borders (draw borders around container only if it is not the only container on this workspace) 
 # on|no_gaps (on=always activate and no_gaps=only activate if the gap size to the edge of the screen is 0)
@@ -447,3 +448,6 @@ exec_always  --no-startup-id $HOME/.config/polybar/launch.sh
 
 exec --no-startup-id xrandr --output eDP --set TearFree on
 exec --no-startup-id gammastep
+
+bindsym $mod+Mod1+s exec $HOME/.config/i3/scripts/singlescreen.sh
+bindsym $mod+Mod1+d exec $HOME/.config/i3/scripts/dualscreen.sh

@@ -112,7 +112,7 @@ export PIP_USER=1
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-(cat ~/.cache/wal/sequences &)
+#(cat ~/.cache/wal/sequences &)
 
 sd() {
     cd $(find -P ./ -type d | fzf)
@@ -128,3 +128,4 @@ fi
 if [ -x "$(command -v trash)" ]; then
 	alias rm="echo 'Saved deleted' && trash"
 fi
+bindkey -v

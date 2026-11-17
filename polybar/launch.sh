@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
-MONITOR="eDP"
+MONITOR="$(polybar --list-monitors | grep "primary" | cut -d":" -f1)"
+
 # Terminate already running bar instances
 # killall -q polybar
 pkill polybar

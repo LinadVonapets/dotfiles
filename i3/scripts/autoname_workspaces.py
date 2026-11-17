@@ -67,6 +67,7 @@ WINDOW_ICONS = {
     'filezilla': fa.icons['server'],
     'firefox': fa.icons['firefox'],
     'firefox-esr': fa.icons['firefox'],
+    'zen': fa.icons['firefox'],
     'gimp': fa.icons['image'],
     'gimp-2.8': fa.icons['image'],
     'gnome-control-center': fa.icons['toggle-on'],
@@ -114,9 +115,13 @@ WINDOW_ICONS = {
     'zoom': fa.icons['comment'],
     'telegram': fa.icons['telegram'],
     'discord': fa.icons['discord'],
+    'discord-screenaudio': fa.icons['discord'],
+    'emacs': fa.icons['code'],
+    'emacs': fa.icons['code'],
     'pcmanfm': fa.icons['folder-open'],
     'vivaldi-stable': fa.icons['globe'],
-    'code': fa.icons['code']
+    'code': fa.icons['code'],
+    'Godot': ""
 }
 
 # This icon is used for any application not in the list above

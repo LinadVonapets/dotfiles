@@ -72,6 +72,7 @@ font-2 = "Font Awesome 6 Brands:pixelsize=11;2"
 font-3 = "Noto Color Emoji:scale=9;2"
 font-4 = "unifont:pixelsize=10;2;antialias=True"
 font-5 = "DejaVu Sans:pixelsize=10;2"
+font-6 = "Sauce Code Pro Nerd Font:pixelsize=13;2"
 ; font-2 = Wuncon Siji:antialias=false:pixelsize=8;1		# Symbols (CPU, RAM, etc.)
 ; font-3 = Noto Sans CJK JP:size=10:antialias=true;0		# (Japanese) Band names, etc.
 
@@ -124,7 +125,7 @@ modules-right = separator memory battery xkeyboard separator date
 ; tray-position = right
 ; tray-padding = 2
 
-bottom = false
+bottom = true
 
 scroll-up = i3wm-wsnext
 scroll-down = i3wm-wsprev
@@ -424,12 +425,8 @@ date-alt= %a %d.%m.%Y
 time = %H:%M
 time-alt = %H:%M:%S
 
-; format-prefix = " "
-; format-prefix-foreground = ${colors.color4}
-
 label = %date%  %time%
 
-#click-right = LC_ALL=C cal -m | xmessage -file -
 
 [module/volume]
 type = internal/pulseaudio
