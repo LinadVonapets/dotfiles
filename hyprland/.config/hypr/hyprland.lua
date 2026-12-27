@@ -48,7 +48,7 @@ hl.monitor({
 ---------------------
 
 -- Set programs that you use
-local terminal    = "kitty"
+local terminal    = "xdg-terminal-exec"
 local fileManager = "dolphin"
 local menu = "rofi -show drun"
 
